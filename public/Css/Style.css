@@ -1,0 +1,74 @@
+.background {
+    background: linear-gradient(to right, rgb(94, 1, 81), rgb(5, 136, 180), rgb(159, 4, 45));
+    padding: 15px;
+    color: aliceblue;
+    font-size: 1.3rem;
+}
+.back{
+    background-color: rgb(36, 0, 52);
+    color: aliceblue;
+    padding: 10px;
+    padding-left: 5px;
+     
+     font-size: 1.1rem;
+     
+}
+
+.button {
+    background-color: rgba(4, 9, 163, 0.729);
+    color: aliceblue;
+    border: 1px solid grey;
+
+
+}
+
+.card-title {
+    font-size: 1rem;
+    text-align: justify;
+    height: 100px;
+    overflow: auto;
+
+}
+
+.card-title::-webkit-scrollbar {
+    display: none;
+}
+
+.source-date-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(34, 0, 59);
+    color: aliceblue;
+    padding-top: 10px;
+    padding: 0 10px;
+    margin-bottom: 10px;
+
+}
+
+.source-date-container p {
+    font-size: 0.65rem;
+
+}
+
+.card-text {
+    font-size: 0.8rem;
+    height: 180px;
+
+
+}
+
+@media only screen and (min-width:0)and(max-width:576px) {
+    .card-title {
+
+        height: 80px;
+
+
+    }
+
+    .card-text {
+        height: 130px;
+
+
+    }
+
+}
